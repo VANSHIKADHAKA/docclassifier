@@ -1,0 +1,8 @@
+__pycache__/
+node_modules/
+*.db
+backend/uploads/
+backend/model.joblib
+dist/
+.env
+venv/

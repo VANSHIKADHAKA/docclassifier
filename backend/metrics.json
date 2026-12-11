@@ -1,0 +1,17 @@
+{
+  "model": "LogisticRegression",
+  "features": "TF-IDF char 3-5 grams",
+  "classes": [
+    "Aadhaar",
+    "PAN",
+    "Marksheet",
+    "Other"
+  ],
+  "macro_f1_noisy_synthetic": {
+    "LogisticRegression": 0.9875,
+    "NaiveBayes": 0.9824,
+    "RandomForest": 0.9582,
+    "SVM": 0.9777
+  },
+  "ocr_image_accuracy_synthetic": 1.0
+}
